@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-text-splitters
+pypdf
+python-dotenv
+chromadb
+tiktoken
+openai
+sentence-transformers
+torch
